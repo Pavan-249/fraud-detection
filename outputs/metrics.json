@@ -1,0 +1,71 @@
+[
+  {
+    "model": "Logistic Reg",
+    "auroc": 1.0,
+    "avg_precision": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "threshold": 0.6682,
+    "TP": 200,
+    "FP": 0,
+    "TN": 9800,
+    "FN": 0,
+    "confusion_matrix": [
+      [
+        9800,
+        0
+      ],
+      [
+        0,
+        200
+      ]
+    ]
+  },
+  {
+    "model": "XGBoost",
+    "auroc": 1.0,
+    "avg_precision": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "threshold": 0.524,
+    "TP": 200,
+    "FP": 0,
+    "TN": 9800,
+    "FN": 0,
+    "confusion_matrix": [
+      [
+        9800,
+        0
+      ],
+      [
+        0,
+        200
+      ]
+    ]
+  },
+  {
+    "model": "MLP (PyTorch)",
+    "auroc": 1.0,
+    "avg_precision": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "threshold": 0.996,
+    "TP": 200,
+    "FP": 0,
+    "TN": 9800,
+    "FN": 0,
+    "confusion_matrix": [
+      [
+        9800,
+        0
+      ],
+      [
+        0,
+        200
+      ]
+    ]
+  }
+]
